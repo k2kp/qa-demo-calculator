@@ -25,6 +25,8 @@ Append each path to `http://127.0.0.1:8000`.
 | `/add?a=2.5&b=3` | `{"result":5.5}` |
 | `/subtract?a=0&b=4` | `{"result":-4.0}` |
 | `/multiply?a=-5&b=2` | `{"result":-10.0}` |
+| `/divide?a=7&b=2` | `{"result":3.5}` |
+| `/divide?a=6.25&b=2.5` | `{"result":2.5}` |
 
 Arithmetic requires two finite numbers, `a` and `b`. Missing or invalid values and floating-point overflow return HTTP 422 with a `detail` field.
 
