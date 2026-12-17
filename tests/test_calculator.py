@@ -28,6 +28,12 @@ def test_status(path, expected):
         ("/multiply", 2.5, 3, 7.5),
         ("/multiply", -5, 2, -10),
         ("/multiply", 4, 0, 0),
+        ("/divide", 12, 3, 4),
+        ("/divide", 7, 2, 3.5),
+        ("/divide", 6.25, 2.5, 2.5),
+        ("/divide", -9, 3, -3),
+        ("/divide", 8, -2, -4),
+        ("/divide", 0, 5, 0),
     ],
 )
 def test_calculation(path, a, b, expected):
@@ -36,7 +42,7 @@ def test_calculation(path, a, b, expected):
     assert response.json() == {"result": expected}
 
 
-@pytest.mark.parametrize("path", ["/add", "/subtract", "/multiply"])
+@pytest.mark.parametrize("path", ["/add", "/subtract", "/multiply", "/divide"])
 @pytest.mark.parametrize(
     "params",
     [

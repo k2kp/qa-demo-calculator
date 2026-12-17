@@ -36,3 +36,8 @@ def subtract(a: Number, b: Number):
 @app.get("/multiply")
 def multiply(a: Number, b: Number):
     return result(a * b)
+
+
+@app.get("/divide")
+def divide(a: Number, b: Number):
+    return result(a / b)
